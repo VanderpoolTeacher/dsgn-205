@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="One paragraph shown at three levels of text-to-background contrast with their measured ratios and pass or fail marks">
+  <title>Contrast, measured</title>
+  <rect width="900" height="380" fill="#ffffff"/>
+  <text x="450" y="36" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#565c66">SAME TEXT · SAME SIZE · WHITE BACKGROUND</text>
+
+  <!-- 1 -->
+  <rect x="55" y="58" width="250" height="150" fill="#ffffff" stroke="#ced3ca"/>
+  <g font-family="Georgia, serif" font-size="12" fill="#b4b8bd">
+    <text x="72" y="88">The pantry is open on Tuesday,</text>
+    <text x="72" y="106">Thursday and Saturday from</text>
+    <text x="72" y="124">nine until one. You do not need</text>
+    <text x="72" y="142">a referral and there is no form</text>
+    <text x="72" y="160">to fill in.</text>
+  </g>
+  <text x="180" y="234" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#9e2b2b">2.1 : 1</text>
+  <text x="180" y="256" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#9e2b2b">FAILS</text>
+  <text x="180" y="278" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">“refined”</text>
+
+  <!-- 2 -->
+  <rect x="325" y="58" width="250" height="150" fill="#ffffff" stroke="#ced3ca"/>
+  <g font-family="Georgia, serif" font-size="12" fill="#767b83">
+    <text x="342" y="88">The pantry is open on Tuesday,</text>
+    <text x="342" y="106">Thursday and Saturday from</text>
+    <text x="342" y="124">nine until one. You do not need</text>
+    <text x="342" y="142">a referral and there is no form</text>
+    <text x="342" y="160">to fill in.</text>
+  </g>
+  <text x="450" y="234" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#9e6812">4.6 : 1</text>
+  <text x="450" y="256" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#9e6812">PASSES — just</text>
+  <text x="450" y="278" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">not at small sizes</text>
+
+  <!-- 3 -->
+  <rect x="595" y="58" width="250" height="150" fill="#ffffff" stroke="#ced3ca"/>
+  <g font-family="Georgia, serif" font-size="12" fill="#171a22">
+    <text x="612" y="88">The pantry is open on Tuesday,</text>
+    <text x="612" y="106">Thursday and Saturday from</text>
+    <text x="612" y="124">nine until one. You do not need</text>
+    <text x="612" y="142">a referral and there is no form</text>
+    <text x="612" y="160">to fill in.</text>
+  </g>
+  <text x="720" y="234" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#2f6b4f">15.8 : 1</text>
+  <text x="720" y="256" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#2f6b4f">PASSES</text>
+  <text x="720" y="278" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">at any size</text>
+
+  <line x1="55" y1="304" x2="845" y2="304" stroke="#e3e6e0" stroke-width="1"/>
+  <text x="450" y="336" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="19" fill="#171a22">Grey on white is a design choice, and it excludes people.</text>
+  <text x="450" y="364" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">Ratios are indicative. Measure your own — checkers are free and take a minute.</text>
+</svg>

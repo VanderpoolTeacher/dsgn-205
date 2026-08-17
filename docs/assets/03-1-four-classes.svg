@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="The word Hours set once in a serif, a sans serif, a slab serif and a display face, all at the same point size, with each class named beneath">
+  <title>The four classes, one word each</title>
+  <rect width="900" height="300" fill="#ffffff"/>
+  <text x="450" y="40" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#565c66">SAME WORD · SAME POINT SIZE</text>
+
+  <text x="120" y="140" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#171a22">Hours</text>
+  <text x="120" y="180" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1.2" fill="#2f4f6b">SERIF</text>
+  <text x="120" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">strokes on the ends</text>
+
+  <text x="345" y="140" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="62" fill="#171a22">Hours</text>
+  <text x="345" y="180" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1.2" fill="#2f4f6b">SANS SERIF</text>
+  <text x="345" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">without them</text>
+
+  <text x="570" y="140" text-anchor="middle" font-family="Rockwell, 'Roboto Slab', Georgia, serif" font-size="62" font-weight="700" fill="#171a22">Hours</text>
+  <text x="570" y="180" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1.2" fill="#2f4f6b">SLAB</text>
+  <text x="570" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">heavy, rectangular</text>
+
+  <text x="790" y="140" text-anchor="middle" font-family="Impact, 'Haettenschweiler', sans-serif" font-size="62" fill="#171a22">HOURS</text>
+  <text x="790" y="180" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="12" letter-spacing="1.2" fill="#2f4f6b">DISPLAY</text>
+  <text x="790" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">large sizes, short bursts</text>
+
+  <line x1="60" y1="240" x2="840" y2="240" stroke="#e3e6e0" stroke-width="1"/>
+  <text x="450" y="272" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="18" fill="#171a22">Naming, not the lesson. You need the words to have the conversation.</text>
+</svg>

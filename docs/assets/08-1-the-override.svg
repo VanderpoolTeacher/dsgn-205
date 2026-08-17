@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Four headings shown styled and consistent, then with one overridden by hand and visually identical, then after a style change where three moved and one did not">
+  <title>The override — invisible until the definition changes</title>
+  <rect width="900" height="400" fill="#ffffff"/>
+
+  <!-- PANEL 1 -->
+  <text x="150" y="42" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#565c66">1 · ALL STYLED</text>
+  <rect x="55" y="58" width="190" height="180" fill="#fbfbfa" stroke="#ced3ca"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#171a22">
+    <text x="72" y="90">Opening hours</text><text x="72" y="132">What to bring</text>
+    <text x="72" y="174">Getting here</text><text x="72" y="216">Who to ask</text>
+  </g>
+
+  <!-- PANEL 2 -->
+  <text x="450" y="42" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#565c66">2 · ONE OVERRIDDEN BY HAND</text>
+  <rect x="355" y="58" width="190" height="180" fill="#fbfbfa" stroke="#ced3ca"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#171a22">
+    <text x="372" y="90">Opening hours</text><text x="372" y="132">What to bring</text>
+    <text x="372" y="174">Getting here</text><text x="372" y="216">Who to ask</text>
+  </g>
+  <text x="450" y="262" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#8b9199">Identical. Nothing marks it.</text>
+  <text x="450" y="280" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#8b9199">You cannot tell which one.</text>
+
+  <!-- PANEL 3 -->
+  <text x="750" y="42" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#c8442a">3 · DEFINITION CHANGED</text>
+  <rect x="655" y="58" width="190" height="180" fill="#fbfbfa" stroke="#c8442a" stroke-width="1.5"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#171a22">
+    <text x="672" y="92">Opening hours</text><text x="672" y="136">What to bring</text>
+  </g>
+  <text x="672" y="178" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#171a22">Getting here</text>
+  <rect x="666" y="163" width="150" height="22" fill="none" stroke="#c8442a" stroke-width="1.5"/>
+  <text x="824" y="178" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#c8442a" text-anchor="end">did not move</text>
+  <text x="672" y="222" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#171a22">Who to ask</text>
+
+  <text x="750" y="262" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#c8442a">Three moved. One did not.</text>
+  <text x="750" y="280" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#c8442a"><tspan font-weight="600">Now you know which.</tspan></text>
+
+  <line x1="55" y1="308" x2="845" y2="308" stroke="#e3e6e0" stroke-width="1"/>
+  <text x="450" y="340" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="19" fill="#171a22">It reports as styled. It looks styled. It will not follow the definition any more.</text>
+  <text x="450" y="372" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#565c66">The propagation check is the only thing that finds it — and it takes fifteen seconds.</text>
+</svg>

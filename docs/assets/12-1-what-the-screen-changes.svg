@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="An A4 spread beside the same content at phone width, with line lengths and type sizes marked, showing the measure changing, the vertical stack overflowing and type below readable size">
+  <title>What the screen changes</title>
+  <rect width="900" height="430" fill="#ffffff"/>
+
+  <text x="200" y="40" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#565c66">A4 · 595 pt WIDE</text>
+  <text x="640" y="40" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#c8442a">PHONE · 390 pt WIDE</text>
+
+  <!-- A4 -->
+  <rect x="80" y="58" width="240" height="250" fill="#ffffff" stroke="#ced3ca"/>
+  <rect x="96" y="76" width="208" height="20" fill="#171a22"/>
+  <g fill="#8b9199">
+    <rect x="96" y="110" width="98" height="5"/><rect x="96" y="120" width="98" height="5"/>
+    <rect x="96" y="130" width="98" height="5"/><rect x="96" y="140" width="98" height="5"/>
+    <rect x="206" y="110" width="98" height="5"/><rect x="206" y="120" width="98" height="5"/>
+    <rect x="206" y="130" width="98" height="5"/><rect x="206" y="140" width="76" height="5"/>
+  </g>
+  <rect x="96" y="162" width="208" height="86" fill="#c3c8cf"/>
+  <rect x="96" y="262" width="140" height="5" fill="#8b9199"/>
+  <rect x="96" y="274" width="110" height="5" fill="#8b9199"/>
+  <path d="M96 322 L194 322" stroke="#2f6b4f" stroke-width="1"/>
+  <path d="M96 318 L96 326 M194 318 L194 326" stroke="#2f6b4f" stroke-width="1"/>
+  <text x="145" y="340" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#2f6b4f">62 characters</text>
+
+  <!-- PHONE -->
+  <rect x="560" y="58" width="158" height="250" fill="#ffffff" stroke="#c8442a" stroke-width="1.5"/>
+  <rect x="574" y="74" width="130" height="14" fill="#171a22"/>
+  <g fill="#8b9199">
+    <rect x="574" y="102" width="130" height="4"/><rect x="574" y="110" width="130" height="4"/>
+    <rect x="574" y="118" width="130" height="4"/><rect x="574" y="126" width="130" height="4"/>
+    <rect x="574" y="134" width="130" height="4"/><rect x="574" y="142" width="130" height="4"/>
+    <rect x="574" y="150" width="130" height="4"/><rect x="574" y="158" width="96" height="4"/>
+  </g>
+  <rect x="574" y="176" width="130" height="54" fill="#c3c8cf"/>
+  <rect x="574" y="242" width="118" height="4" fill="#8b9199"/>
+  <rect x="574" y="252" width="96" height="4" fill="#8b9199"/>
+  <rect x="574" y="262" width="130" height="4" fill="#8b9199" opacity="0.6"/>
+  <rect x="574" y="272" width="110" height="4" fill="#8b9199" opacity="0.35"/>
+  <line x1="560" y1="308" x2="718" y2="308" stroke="#c8442a" stroke-width="1.5"/>
+  <rect x="574" y="284" width="90" height="4" fill="#8b9199" opacity="0.18"/>
+  <text x="639" y="326" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#c8442a">below the fold</text>
+
+  <path d="M574 348 L704 348" stroke="#c8442a" stroke-width="1"/>
+  <path d="M574 344 L574 352 M704 344 L704 352" stroke="#c8442a" stroke-width="1"/>
+  <text x="639" y="366" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#c8442a">118 characters</text>
+
+  <text x="420" y="188" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" fill="#ced3ca">→</text>
+
+  <line x1="80" y1="384" x2="820" y2="384" stroke="#e3e6e0" stroke-width="1"/>
+  <text x="450" y="414" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="18" fill="#171a22">Two thirds the width. The measure doubles, the stack overflows, and type that worked on paper does not.</text>
+</svg>

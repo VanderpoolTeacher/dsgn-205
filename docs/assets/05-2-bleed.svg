@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="A page with trim edge, margin and bleed line marked, showing artwork that stops at the trim leaving a white sliver after a drifted cut, beside artwork extending into the bleed">
+  <title>Bleed, and what a drifted cut does</title>
+  <rect width="900" height="430" fill="#ffffff"/>
+
+  <!-- LEFT: stops at trim -->
+  <text x="220" y="40" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#9e2b2b">ARTWORK STOPS AT TRIM</text>
+  <rect x="130" y="60" width="180" height="200" fill="none" stroke="#c8442a" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="145" y="75" width="150" height="170" fill="none" stroke="#171a22" stroke-width="1.5"/>
+  <rect x="145" y="75" width="150" height="170" fill="#2f4f6b"/>
+  <rect x="160" y="90" width="120" height="140" fill="none" stroke="#ffffff" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+  <text x="322" y="66" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#c8442a">bleed line</text>
+  <text x="322" y="150" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#171a22">trim</text>
+  <text x="322" y="236" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#8b9199">margin</text>
+
+  <text x="220" y="292" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#565c66">AFTER A DRIFTED CUT</text>
+  <rect x="152" y="304" width="150" height="56" fill="#2f4f6b"/>
+  <rect x="145" y="304" width="7" height="56" fill="#ffffff" stroke="#c8442a" stroke-width="1"/>
+  <text x="220" y="382" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" fill="#9e2b2b"><tspan font-weight="600">A white sliver.</tspan> The cut drifted</text>
+  <text x="220" y="400" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" fill="#9e2b2b">off the artwork.</text>
+
+  <line x1="450" y1="60" x2="450" y2="380" stroke="#e3e6e0" stroke-width="1"/>
+
+  <!-- RIGHT: extends into bleed -->
+  <text x="680" y="40" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#2f6b4f">ARTWORK EXTENDS INTO BLEED</text>
+  <rect x="590" y="60" width="180" height="200" fill="#2f4f6b"/>
+  <rect x="590" y="60" width="180" height="200" fill="none" stroke="#2f6b4f" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="605" y="75" width="150" height="170" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="782" y="66" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#2f6b4f">bleed line</text>
+  <text x="782" y="150" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#ffffff">trim</text>
+
+  <text x="680" y="292" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#565c66">AFTER A DRIFTED CUT</text>
+  <rect x="612" y="304" width="150" height="56" fill="#2f4f6b"/>
+  <text x="680" y="382" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" fill="#2f6b4f"><tspan font-weight="600">Nothing.</tspan> The cut drifted</text>
+  <text x="680" y="400" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" fill="#2f6b4f">through artwork.</text>
+
+  <rect x="120" y="404" width="660" height="0" fill="none"/>
+  <text x="450" y="424" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="18" fill="#171a22">Setting bleed in the dialog does not create bleed. It gives you a line. The artwork still has to reach it.</text>
+</svg>

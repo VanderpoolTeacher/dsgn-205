@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-label="Two typefaces at the same point size with different x-heights marked, and the same word shown small beneath each — one still readable, one not">
+  <title>x-height, and what it does when the type gets small</title>
+  <rect width="900" height="380" fill="#ffffff"/>
+  <text x="450" y="36" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#565c66">IDENTICAL POINT SIZE</text>
+
+  <!-- LEFT: small x-height -->
+  <line x1="70" y1="70" x2="400" y2="70" stroke="#c3c8cf" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="70" y1="150" x2="400" y2="150" stroke="#c3c8cf" stroke-width="1"/>
+  <line x1="70" y1="108" x2="400" y2="108" stroke="#c8442a" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="235" y="140" text-anchor="middle" font-family="Didot, 'Bodoni MT', Georgia, serif" font-size="82" fill="#171a22">han</text>
+  <text x="412" y="112" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#c8442a">x-height</text>
+  <path d="M400 108 L400 150" stroke="#c8442a" stroke-width="1"/>
+  <text x="235" y="180" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#8b9199">SMALL x-HEIGHT</text>
+
+  <line x1="450" y1="60" x2="450" y2="300" stroke="#e3e6e0" stroke-width="1"/>
+
+  <!-- RIGHT: large x-height -->
+  <line x1="500" y1="70" x2="830" y2="70" stroke="#c3c8cf" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="500" y1="150" x2="830" y2="150" stroke="#c3c8cf" stroke-width="1"/>
+  <line x1="500" y1="90" x2="830" y2="90" stroke="#2f6b4f" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="665" y="140" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="72" fill="#171a22">han</text>
+  <text x="842" y="94" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#2f6b4f">x-height</text>
+  <path d="M830 90 L830 150" stroke="#2f6b4f" stroke-width="1"/>
+  <text x="665" y="180" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#8b9199">LARGE x-HEIGHT</text>
+
+  <!-- the same word, small -->
+  <text x="450" y="228" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#565c66">NOW AT BODY SIZE — 9 pt</text>
+  <text x="235" y="262" text-anchor="middle" font-family="Didot, 'Bodoni MT', Georgia, serif" font-size="13" fill="#171a22">handwritten notice</text>
+  <text x="665" y="262" text-anchor="middle" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="12" fill="#171a22">handwritten notice</text>
+
+  <text x="235" y="292" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#c8442a">closes up</text>
+  <text x="665" y="292" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#2f6b4f">still open</text>
+
+  <line x1="70" y1="318" x2="830" y2="318" stroke="#e3e6e0" stroke-width="1"/>
+  <text x="450" y="348" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="18" fill="#171a22">Your publication is twelve pages of body text, read by somebody standing up.</text>
+</svg>

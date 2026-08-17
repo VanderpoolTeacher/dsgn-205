@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 9 slides &middot; DSGN 205</title>
+<link rel="stylesheet" href="../style.css?v=518163b1">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="../index.html"><b>DSGN 205</b> <span>Page Layout</span></a>
+</header>
+<main>
+<nav class="crumb"><a href="../index.html">All weeks</a><span>/</span><a href="index.html">Week 9</a><span>/</span><em>Slides</em></nav>
+<h1>Week 9 slides<span class="sub">Image and text, and the first critique</span></h1><p class="rvnote">What was on screen in class. Arrow keys or click to move.</p><div class="deckwrap" id="deckwrap"><div class="deck" id="deck" tabindex="0"><section class="slide"><div class="stext"><p class="sn">1 / 10</p><h2>Title</h2><div class="sbody"><p>DSGN 205 · Page Layout<br />
+<strong>Week 9 — Image and text, and the first critique</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">2 / 10</p><h2>Lesson outcomes</h2><div class="sbody">
+
+<p><strong>9.1</strong> Place imagery so that removing it changes what
+the piece says.<br />
+<strong>9.2</strong> Say what an image is doing that the text is
+not.<br />
+<strong>9.3</strong> Give a reading of unfamiliar work that locates a
+cause.</p>
+</div></div></section>
+<section class="slide split"><div class="stext"><p class="sn">3 / 10</p><h2>The test for an image</h2><div class="sbody">
+
+<p><strong>Remove it. Does the piece say something
+different?</strong></p>
+<p>If no, it is decoration.</p>
+</div></div><p class="spend">Shown in class.</p></section>
+<section class="slide"><div class="stext"><p class="sn">4 / 10</p><h2>What is it doing that the text is not?</h2><div class="sbody">
+
+<p>Show <strong>scale</strong> — forty people queuing at 8 a.m.<br />
+Show <strong>a place</strong> — which door, what it looks like.<br />
+Show <strong>who</strong> — that the people running this look like the
+people using it.<br />
+Show <strong>a condition</strong> — what "the roof needs work"
+means.</p>
+<p><strong>"It breaks up the text" is decoration.</strong> That
+is a job for space.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">5 / 10</p><h2>Scaling and cropping</h2><div class="sbody">
+
+<p>An image placed at the size the gap happens to be <strong>is a gap
+with a picture in it.</strong></p>
+<p><strong>Crop deliberately.</strong> Most supplied photographs are a
+subject and a lot of car park.</p>
+<p>Never scale non-proportionally.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">6 / 10</p><h2>Guides on, everybody</h2><div class="sbody">
+
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">7 / 10</p><h2>Critique — the standard</h2><div class="sbody">
+
+<p><strong>Locate a cause in the layout.</strong></p>
+<p>"The hierarchy is strong" — an effect.<br />
+"The date is the only bold item on the spread, so I read it before
+the heading" — <strong>a cause.</strong></p>
+<p>And it must survive: <strong>why do you think that
+happened?</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">8 / 10</p><h2>What does not count</h2><div class="sbody">
+
+<p>"I like the colours" — a preference.<br />
+"It's confusing" — an effect, restated.<br />
+<strong>"Maybe make the headline bigger"</strong> — <strong>a
+fix with no problem named.</strong></p>
+<p><strong>Name the problem. The maker finds the fix.</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">9 / 10</p><h2>[Demo] One critique, modelled</h2><div class="sbody">
+
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">10 / 10</p><h2>Receiving it</h2><div class="sbody">
+
+<p><strong>You do not defend. You write it down.</strong></p>
+<p>In the words it was said in.</p>
+<p>The reader in week 13 will not be there to have it explained to them
+either.</p>
+</div></div></section></div><div class="dhud"><button type="button" id="prev">&larr; Back</button><span id="dcount"></span><span class="dright"><button type="button" id="fs">Full screen</button><button type="button" id="next">Next &rarr;</button></span></div></div>
+<script>
+(function(){
+  var d=document.getElementById('deck');
+  if(!d) return;
+  var s=[].slice.call(d.querySelectorAll('.slide')), i=0,
+      c=document.getElementById('dcount');
+  var pv=document.getElementById('prev'), nx=document.getElementById('next');
+  function show(n){ i=Math.max(0,Math.min(s.length-1,n));
+    s.forEach(function(el,k){el.classList.toggle('on',k===i);});
+    c.textContent=(i+1)+' / '+s.length;
+    pv.disabled=(i===0); nx.disabled=(i===s.length-1); }
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key===' '){show(i+1);e.preventDefault();}
+    else if(e.key==='ArrowLeft'){show(i-1);e.preventDefault();}
+    else if(e.key==='Home'){show(0);e.preventDefault();}
+    else if(e.key==='End'){show(s.length-1);e.preventDefault();}});
+  d.addEventListener('click',function(){ if(i<s.length-1) show(i+1); });
+  document.getElementById('next').addEventListener('click',function(e){e.stopPropagation();show(i+1);});
+  document.getElementById('prev').addEventListener('click',function(e){e.stopPropagation();show(i-1);});
+  var wrap=document.getElementById('deckwrap'), fsb=document.getElementById('fs');
+  function inFS(){return document.fullscreenElement||document.webkitFullscreenElement;}
+  function paint(on){ wrap.classList.toggle('presenting',on);
+    document.body.classList.toggle('presenting',on);
+    fsb.textContent=on?'Exit full screen':'Full screen';
+    if(on) d.focus(); }
+  fsb.addEventListener('click',function(e){ e.stopPropagation();
+    var on=!wrap.classList.contains('presenting');
+    paint(on);
+    try{ if(on){ (wrap.requestFullscreen||wrap.webkitRequestFullscreen||function(){}).call(wrap); }
+         else if(inFS()){ (document.exitFullscreen||document.webkitExitFullscreen).call(document); } }
+    catch(err){}
+  });
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){
+    document.addEventListener(ev,function(){ if(!inFS()) paint(false); });});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&wrap.classList.contains('presenting')) paint(false);});
+  d.addEventListener('click',function(e){
+    var b=e.target.closest('.opt'); if(!b) return;
+    e.stopPropagation();
+    var box=b.closest('.check'), fb=box.querySelector('.qfb'),
+        ok=b.dataset.k===box.dataset.answer;
+    box.querySelectorAll('.opt').forEach(function(o){o.classList.remove('picked');});
+    b.classList.add('picked');
+    box.classList.toggle('right',ok); box.classList.toggle('wrong',!ok);
+    var t=b.dataset.fb.replace(/^(Right|Yes|Correct)[.,]?\s*/i,'');
+    fb.innerHTML='<b>'+(ok?'Yes.':'Not this one.')+'</b> '+t;
+  },true);
+  var x=null;
+  d.addEventListener('touchstart',function(e){x=e.changedTouches[0].clientX;},{passive:true});
+  d.addEventListener('touchend',function(e){ if(x===null)return;
+    var dx=e.changedTouches[0].clientX-x; if(Math.abs(dx)>45) show(dx<0?i+1:i-1); x=null;},{passive:true});
+  show(0);
+})();
+</script>
+
+</main>
+<footer>
+  <p>DSGN 205 &middot; Page Layout</p>
+  <p class="fine">Student materials, generated from course source.</p>
+</footer>
+</body>
+</html>

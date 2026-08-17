@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="One page shown as a two-, three- and four-column grid with gutters marked, and content blocks spanning different numbers of columns in each">
+  <title>Column grids, and content that spans</title>
+  <rect width="900" height="420" fill="#ffffff"/>
+
+  <!-- TWO -->
+  <text x="150" y="42" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#565c66">TWO COLUMNS</text>
+  <rect x="70" y="60" width="160" height="220" fill="none" stroke="#ced3ca" stroke-width="1"/>
+  <rect x="82" y="72" width="66" height="196" fill="#f3f5f7"/>
+  <rect x="152" y="72" width="66" height="196" fill="#f3f5f7"/>
+  <rect x="82" y="82" width="136" height="20" fill="#171a22"/>
+  <rect x="82" y="116" width="66" height="58" fill="#8b9199"/>
+  <rect x="152" y="116" width="66" height="58" fill="#8b9199"/>
+  <rect x="82" y="190" width="136" height="42" fill="#c3c8cf"/>
+  <text x="150" y="300" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">Divides in half. Calm,</text>
+  <text x="150" y="317" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">and can go monotonous.</text>
+
+  <!-- THREE -->
+  <text x="450" y="42" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#c8442a">THREE COLUMNS</text>
+  <rect x="370" y="60" width="160" height="220" fill="none" stroke="#c8442a" stroke-width="1.5"/>
+  <rect x="382" y="72" width="42" height="196" fill="#faf1ee"/>
+  <rect x="428" y="72" width="42" height="196" fill="#faf1ee"/>
+  <rect x="474" y="72" width="42" height="196" fill="#faf1ee"/>
+  <rect x="382" y="82" width="88" height="20" fill="#171a22"/>
+  <rect x="382" y="116" width="42" height="80" fill="#8b9199"/>
+  <rect x="428" y="116" width="88" height="52" fill="#c3c8cf"/>
+  <rect x="428" y="180" width="88" height="16" fill="#8b9199"/>
+  <rect x="382" y="212" width="134" height="46" fill="#c3c8cf"/>
+  <text x="450" y="300" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#c8442a"><tspan font-weight="600">Full width, two thirds, one third.</tspan></text>
+  <text x="450" y="317" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#c8442a">The workhorse.</text>
+
+  <!-- FOUR -->
+  <text x="750" y="42" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#565c66">FOUR COLUMNS</text>
+  <rect x="670" y="60" width="160" height="220" fill="none" stroke="#ced3ca" stroke-width="1"/>
+  <rect x="682" y="72" width="30" height="196" fill="#f3f5f7"/>
+  <rect x="716" y="72" width="30" height="196" fill="#f3f5f7"/>
+  <rect x="750" y="72" width="30" height="196" fill="#f3f5f7"/>
+  <rect x="784" y="72" width="30" height="196" fill="#f3f5f7"/>
+  <rect x="682" y="82" width="132" height="18" fill="#171a22"/>
+  <rect x="682" y="114" width="64" height="70" fill="#c3c8cf"/>
+  <rect x="750" y="114" width="64" height="34" fill="#8b9199"/>
+  <rect x="750" y="156" width="30" height="28" fill="#8b9199"/>
+  <rect x="682" y="198" width="30" height="60" fill="#8b9199"/>
+  <rect x="716" y="198" width="98" height="60" fill="#c3c8cf"/>
+  <text x="750" y="300" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">More options. Easier to</text>
+  <text x="750" y="317" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">produce a busy page.</text>
+
+  <text x="70" y="352" font-family="ui-monospace, Menlo, monospace" font-size="10.5" fill="#8b9199">gutter</text>
+  <path d="M100 348 L148 348" stroke="#8b9199" stroke-width="1"/>
+  <path d="M148 344 L148 352" stroke="#8b9199" stroke-width="1"/>
+  <path d="M152 344 L152 352" stroke="#8b9199" stroke-width="1"/>
+
+  <line x1="70" y1="368" x2="830" y2="368" stroke="#e3e6e0" stroke-width="1"/>
+  <text x="450" y="398" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="19" fill="#171a22">The grid says where things may start and stop — not how wide everything is.</text>
+</svg>

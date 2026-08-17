@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 5 slides &middot; DSGN 205</title>
+<link rel="stylesheet" href="../style.css?v=518163b1">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="../index.html"><b>DSGN 205</b> <span>Page Layout</span></a>
+</header>
+<main>
+<nav class="crumb"><a href="../index.html">All weeks</a><span>/</span><a href="index.html">Week 5</a><span>/</span><em>Slides</em></nav>
+<h1>Week 5 slides<span class="sub">Grid systems</span></h1><p class="rvnote">What was on screen in class. Arrow keys or click to move.</p><div class="deckwrap" id="deckwrap"><div class="deck" id="deck" tabindex="0"><section class="slide"><div class="stext"><p class="sn">1 / 9</p><h2>Title</h2><div class="sbody"><p>DSGN 205 · Page Layout<br />
+<strong>Week 5 — Grid systems</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">2 / 9</p><h2>Lesson outcomes</h2><div class="sbody">
+
+<p><strong>5.1</strong> Build a column, modular and baseline grid, and
+say what each is for.<br />
+<strong>5.2</strong> Set margins, bleeds and guides for a stated
+output.<br />
+<strong>5.3</strong> Find the grid under a publication you did not
+make.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">3 / 9</p><h2>A decision made once</h2><div class="sbody">
+
+<p>Without a grid, twelve pages is <strong>twelve separate acts of
+judgement</strong> — and it reads like twelve separate publications.</p>
+<p>With one, the question stops being where does this go and
+becomes which of these goes here.</p>
+</div></div></section>
+<section class="slide split"><div class="stext"><p class="sn">4 / 9</p><h2>Columns and gutters</h2><div class="sbody">
+
+<p>Your text does not have to fill one column.</p>
+<p><strong>The grid says where things may start and stop — not how wide
+everything is.</strong></p>
+</div></div><div class="sfig"><img src="../assets/05-1-column-grids.svg" alt="One page structured as two, three and four columns, with elements spanning varying widths" loading="lazy"></div></section>
+<section class="slide"><div class="stext"><p class="sn">5 / 9</p><h2>Odd and even behave differently</h2><div class="sbody">
+
+<p><strong>Even</strong> — four, six. Divides in half. Calm, and can
+become monotonous.</p>
+<p><strong>Odd</strong> — three, five. Something must be wider than
+something else. <strong>Forces a decision on every spread.</strong></p>
+<p><strong>Three columns is the workhorse.</strong> Full width, two
+thirds, one third.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">6 / 9</p><h2>Margins are a decision about holding</h2><div class="sbody">
+
+<p>A margin is where thumbs go.</p>
+<p><strong>Something read standing up in a lobby needs more margin than
+something read at a desk</strong> — a held publication loses its edges
+to hands.</p>
+</div></div></section>
+<section class="slide split"><div class="stext"><p class="sn">7 / 9</p><h2>Bleed, and the thing that catches everybody</h2><div class="sbody">
+
+<p><strong>Setting bleed in a dialog does not create bleed.</strong></p>
+<p>It gives you a red line. <strong>The artwork still has to reach
+it.</strong></p>
+</div></div><div class="sfig"><img src="../assets/05-2-bleed.svg" alt="A page with trim, margin and bleed marked, showing artwork stopping at the trim and artwork extending past it" loading="lazy"></div></section>
+<section class="slide split"><div class="stext"><p class="sn">8 / 9</p><h2>Find the grid</h2><div class="sbody">
+
+<p>Where does the text start? Does the image start on the same line?</p>
+<p><strong>What measurement repeats?</strong></p>
+</div></div><p class="spend">Shown in class.</p></section>
+<section class="slide"><div class="stext"><p class="sn">9 / 9</p><h2>The test you will get repeatedly</h2><div class="sbody">
+
+<p><strong>Turn the guides on.</strong></p>
+<p>Does every element answer to something?</p>
+<p>A layout composed by eye and a layout built on a grid <strong>look
+identical on the printed page.</strong></p>
+</div></div></section></div><div class="dhud"><button type="button" id="prev">&larr; Back</button><span id="dcount"></span><span class="dright"><button type="button" id="fs">Full screen</button><button type="button" id="next">Next &rarr;</button></span></div></div>
+<script>
+(function(){
+  var d=document.getElementById('deck');
+  if(!d) return;
+  var s=[].slice.call(d.querySelectorAll('.slide')), i=0,
+      c=document.getElementById('dcount');
+  var pv=document.getElementById('prev'), nx=document.getElementById('next');
+  function show(n){ i=Math.max(0,Math.min(s.length-1,n));
+    s.forEach(function(el,k){el.classList.toggle('on',k===i);});
+    c.textContent=(i+1)+' / '+s.length;
+    pv.disabled=(i===0); nx.disabled=(i===s.length-1); }
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key===' '){show(i+1);e.preventDefault();}
+    else if(e.key==='ArrowLeft'){show(i-1);e.preventDefault();}
+    else if(e.key==='Home'){show(0);e.preventDefault();}
+    else if(e.key==='End'){show(s.length-1);e.preventDefault();}});
+  d.addEventListener('click',function(){ if(i<s.length-1) show(i+1); });
+  document.getElementById('next').addEventListener('click',function(e){e.stopPropagation();show(i+1);});
+  document.getElementById('prev').addEventListener('click',function(e){e.stopPropagation();show(i-1);});
+  var wrap=document.getElementById('deckwrap'), fsb=document.getElementById('fs');
+  function inFS(){return document.fullscreenElement||document.webkitFullscreenElement;}
+  function paint(on){ wrap.classList.toggle('presenting',on);
+    document.body.classList.toggle('presenting',on);
+    fsb.textContent=on?'Exit full screen':'Full screen';
+    if(on) d.focus(); }
+  fsb.addEventListener('click',function(e){ e.stopPropagation();
+    var on=!wrap.classList.contains('presenting');
+    paint(on);
+    try{ if(on){ (wrap.requestFullscreen||wrap.webkitRequestFullscreen||function(){}).call(wrap); }
+         else if(inFS()){ (document.exitFullscreen||document.webkitExitFullscreen).call(document); } }
+    catch(err){}
+  });
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){
+    document.addEventListener(ev,function(){ if(!inFS()) paint(false); });});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&wrap.classList.contains('presenting')) paint(false);});
+  d.addEventListener('click',function(e){
+    var b=e.target.closest('.opt'); if(!b) return;
+    e.stopPropagation();
+    var box=b.closest('.check'), fb=box.querySelector('.qfb'),
+        ok=b.dataset.k===box.dataset.answer;
+    box.querySelectorAll('.opt').forEach(function(o){o.classList.remove('picked');});
+    b.classList.add('picked');
+    box.classList.toggle('right',ok); box.classList.toggle('wrong',!ok);
+    var t=b.dataset.fb.replace(/^(Right|Yes|Correct)[.,]?\s*/i,'');
+    fb.innerHTML='<b>'+(ok?'Yes.':'Not this one.')+'</b> '+t;
+  },true);
+  var x=null;
+  d.addEventListener('touchstart',function(e){x=e.changedTouches[0].clientX;},{passive:true});
+  d.addEventListener('touchend',function(e){ if(x===null)return;
+    var dx=e.changedTouches[0].clientX-x; if(Math.abs(dx)>45) show(dx<0?i+1:i-1); x=null;},{passive:true});
+  show(0);
+})();
+</script>
+
+</main>
+<footer>
+  <p>DSGN 205 &middot; Page Layout</p>
+  <p class="fine">Student materials, generated from course source.</p>
+</footer>
+</body>
+</html>

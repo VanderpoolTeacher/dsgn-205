@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 12 slides &middot; DSGN 205</title>
+<link rel="stylesheet" href="../style.css?v=518163b1">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="../index.html"><b>DSGN 205</b> <span>Page Layout</span></a>
+</header>
+<main>
+<nav class="crumb"><a href="../index.html">All weeks</a><span>/</span><a href="index.html">Week 12</a><span>/</span><em>Slides</em></nav>
+<h1>Week 12 slides<span class="sub">Designing for the screen</span></h1><p class="rvnote">What was on screen in class. Arrow keys or click to move.</p><div class="deckwrap" id="deckwrap"><div class="deck" id="deck" tabindex="0"><section class="slide"><div class="stext"><p class="sn">1 / 9</p><h2>Title</h2><div class="sbody"><p>DSGN 205 · Page Layout<br />
+<strong>Week 12 — Designing for the screen</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">2 / 9</p><h2>Read this twice</h2><div class="sbody">
+
+<p><strong>An exported PDF of your print publication is not a digital
+edition.</strong></p>
+<p><strong>The test:</strong> what does your digital edition do that the
+print version could not?</p>
+<p>If there is no answer, it is not one.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">3 / 9</p><h2>Lesson outcomes</h2><div class="sbody">
+
+<p><strong>12.1</strong> State what the screen changes about a layout
+problem.<br />
+<strong>12.2</strong> Name a destination and its frame in numbers.<br />
+<strong>12.3</strong> Reorganise content for a frame you do not
+control.</p>
+</div></div></section>
+<section class="slide split"><div class="stext"><p class="sn">4 / 9</p><h2>Three things the screen changes</h2><div class="sbody">
+
+<p><strong>The frame is not yours</strong> — and it may change while
+they read.<br />
+<strong>The reader scrolls.</strong> No spreads, no page turns.<br />
+<strong>Navigation is not page order.</strong> They cannot see the shape
+of the whole thing.</p>
+</div></div><div class="sfig"><img src="../assets/12-1-what-the-screen-changes.svg" alt="An A4 spread and the same content at phone width, with line lengths and type sizes marked" loading="lazy"></div></section>
+<section class="slide"><div class="stext"><p class="sn">5 / 9</p><h2>Fixed and fluid</h2><div class="sbody">
+
+<p><strong>Fixed</strong> — 1080 × 1080. You know exactly what you are
+designing.<br />
+<strong>Fluid</strong> — a web page, an email. 1400 points, or 360.</p>
+<p><strong>If it is fluid, design the narrow version first.</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">6 / 9</p><h2>Destination roll-call</h2><div class="sbody">
+
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">7 / 9</p><h2>The transfer will break</h2><div class="sbody">
+
+<p>The measure goes wrong — 60 characters becomes 120, or 20.<br />
+<strong>The vertical stack has nowhere to go.</strong><br />
+Type becomes unreadable — 9 pt on paper is not 9 pt on a phone.<br />
+The image dominates, or vanishes.</p>
+<p><strong>Write down which one happened to you.</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">8 / 9</p><h2>Rebuilding, not squeezing</h2><div class="sbody">
+
+<p><strong>What is the one thing this has to do?</strong> Fewer things
+can be first.<br />
+<strong>What can go?</strong> Contact details might belong in a
+caption.<br />
+<strong>What has to get bigger?</strong> Usually type, usually more than
+feels right.</p>
+<p><strong>Same decisions. Different arrangement.</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">9 / 9</p><h2>Friday is the check</h2><div class="sbody">
+
+<p><strong>Week 13 hands this to a real reader.</strong></p>
+<p><strong>No draft, no test.</strong></p>
+</div></div></section></div><div class="dhud"><button type="button" id="prev">&larr; Back</button><span id="dcount"></span><span class="dright"><button type="button" id="fs">Full screen</button><button type="button" id="next">Next &rarr;</button></span></div></div>
+<script>
+(function(){
+  var d=document.getElementById('deck');
+  if(!d) return;
+  var s=[].slice.call(d.querySelectorAll('.slide')), i=0,
+      c=document.getElementById('dcount');
+  var pv=document.getElementById('prev'), nx=document.getElementById('next');
+  function show(n){ i=Math.max(0,Math.min(s.length-1,n));
+    s.forEach(function(el,k){el.classList.toggle('on',k===i);});
+    c.textContent=(i+1)+' / '+s.length;
+    pv.disabled=(i===0); nx.disabled=(i===s.length-1); }
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key===' '){show(i+1);e.preventDefault();}
+    else if(e.key==='ArrowLeft'){show(i-1);e.preventDefault();}
+    else if(e.key==='Home'){show(0);e.preventDefault();}
+    else if(e.key==='End'){show(s.length-1);e.preventDefault();}});
+  d.addEventListener('click',function(){ if(i<s.length-1) show(i+1); });
+  document.getElementById('next').addEventListener('click',function(e){e.stopPropagation();show(i+1);});
+  document.getElementById('prev').addEventListener('click',function(e){e.stopPropagation();show(i-1);});
+  var wrap=document.getElementById('deckwrap'), fsb=document.getElementById('fs');
+  function inFS(){return document.fullscreenElement||document.webkitFullscreenElement;}
+  function paint(on){ wrap.classList.toggle('presenting',on);
+    document.body.classList.toggle('presenting',on);
+    fsb.textContent=on?'Exit full screen':'Full screen';
+    if(on) d.focus(); }
+  fsb.addEventListener('click',function(e){ e.stopPropagation();
+    var on=!wrap.classList.contains('presenting');
+    paint(on);
+    try{ if(on){ (wrap.requestFullscreen||wrap.webkitRequestFullscreen||function(){}).call(wrap); }
+         else if(inFS()){ (document.exitFullscreen||document.webkitExitFullscreen).call(document); } }
+    catch(err){}
+  });
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){
+    document.addEventListener(ev,function(){ if(!inFS()) paint(false); });});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&wrap.classList.contains('presenting')) paint(false);});
+  d.addEventListener('click',function(e){
+    var b=e.target.closest('.opt'); if(!b) return;
+    e.stopPropagation();
+    var box=b.closest('.check'), fb=box.querySelector('.qfb'),
+        ok=b.dataset.k===box.dataset.answer;
+    box.querySelectorAll('.opt').forEach(function(o){o.classList.remove('picked');});
+    b.classList.add('picked');
+    box.classList.toggle('right',ok); box.classList.toggle('wrong',!ok);
+    var t=b.dataset.fb.replace(/^(Right|Yes|Correct)[.,]?\s*/i,'');
+    fb.innerHTML='<b>'+(ok?'Yes.':'Not this one.')+'</b> '+t;
+  },true);
+  var x=null;
+  d.addEventListener('touchstart',function(e){x=e.changedTouches[0].clientX;},{passive:true});
+  d.addEventListener('touchend',function(e){ if(x===null)return;
+    var dx=e.changedTouches[0].clientX-x; if(Math.abs(dx)>45) show(dx<0?i+1:i-1); x=null;},{passive:true});
+  show(0);
+})();
+</script>
+
+</main>
+<footer>
+  <p>DSGN 205 &middot; Page Layout</p>
+  <p class="fine">Student materials, generated from course source.</p>
+</footer>
+</body>
+</html>

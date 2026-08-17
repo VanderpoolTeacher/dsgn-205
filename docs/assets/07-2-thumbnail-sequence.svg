@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Seven publication spreads sketched small and laid out in sequence, showing alternating density — dense, open, dense, open">
+  <title>Seven spreads, read as a set</title>
+  <rect width="900" height="340" fill="#ffffff"/>
+  <text x="450" y="36" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#565c66">THE WHOLE PUBLICATION AT 5 cm · TOO SMALL TO FUSS OVER</text>
+
+  <!-- 7 thumbnails, alternating density -->
+  <g stroke="#ced3ca" stroke-width="1" fill="#ffffff">
+    <rect x="52" y="70" width="104" height="76"/><rect x="172" y="70" width="104" height="76"/>
+    <rect x="292" y="70" width="104" height="76"/><rect x="412" y="70" width="104" height="76"/>
+    <rect x="532" y="70" width="104" height="76"/><rect x="652" y="70" width="104" height="76"/>
+    <rect x="772" y="70" width="104" height="76"/>
+  </g>
+  <line x1="104" y1="70" x2="104" y2="146" stroke="#e3e6e0"/>
+  <line x1="224" y1="70" x2="224" y2="146" stroke="#e3e6e0"/>
+  <line x1="344" y1="70" x2="344" y2="146" stroke="#e3e6e0"/>
+  <line x1="464" y1="70" x2="464" y2="146" stroke="#e3e6e0"/>
+  <line x1="584" y1="70" x2="584" y2="146" stroke="#e3e6e0"/>
+  <line x1="704" y1="70" x2="704" y2="146" stroke="#e3e6e0"/>
+  <line x1="824" y1="70" x2="824" y2="146" stroke="#e3e6e0"/>
+
+  <!-- cover: open -->
+  <rect x="62" y="86" width="84" height="26" fill="#171a22"/>
+  <rect x="62" y="124" width="46" height="5" fill="#8b9199"/>
+  <!-- dense -->
+  <g fill="#8b9199">
+    <rect x="182" y="80" width="36" height="4"/><rect x="182" y="88" width="36" height="4"/><rect x="182" y="96" width="36" height="4"/>
+    <rect x="182" y="104" width="36" height="4"/><rect x="182" y="112" width="36" height="4"/><rect x="182" y="120" width="36" height="4"/>
+    <rect x="182" y="128" width="26" height="4"/>
+    <rect x="230" y="80" width="36" height="4"/><rect x="230" y="88" width="36" height="4"/><rect x="230" y="96" width="36" height="4"/>
+    <rect x="230" y="104" width="36" height="4"/><rect x="230" y="112" width="36" height="4"/><rect x="230" y="120" width="36" height="4"/>
+  </g>
+  <!-- open -->
+  <rect x="302" y="82" width="84" height="42" fill="#c3c8cf"/>
+  <rect x="302" y="132" width="50" height="5" fill="#8b9199"/>
+  <!-- dense -->
+  <g fill="#8b9199">
+    <rect x="302" y="0" width="0" height="0"/>
+    <rect x="422" y="80" width="36" height="4"/><rect x="422" y="88" width="36" height="4"/><rect x="422" y="96" width="36" height="4"/>
+    <rect x="422" y="104" width="36" height="4"/><rect x="422" y="112" width="36" height="4"/><rect x="422" y="120" width="30" height="4"/>
+    <rect x="470" y="80" width="36" height="4"/><rect x="470" y="88" width="36" height="4"/><rect x="470" y="96" width="36" height="4"/>
+    <rect x="470" y="104" width="36" height="4"/><rect x="470" y="112" width="24" height="4"/>
+  </g>
+  <!-- open -->
+  <rect x="542" y="84" width="84" height="38" fill="#c3c8cf"/>
+  <rect x="542" y="130" width="60" height="5" fill="#8b9199"/>
+  <!-- dense -->
+  <g fill="#8b9199">
+    <rect x="662" y="80" width="36" height="4"/><rect x="662" y="88" width="36" height="4"/><rect x="662" y="96" width="36" height="4"/>
+    <rect x="662" y="104" width="36" height="4"/><rect x="662" y="112" width="36" height="4"/><rect x="662" y="120" width="28" height="4"/>
+    <rect x="710" y="80" width="36" height="4"/><rect x="710" y="88" width="36" height="4"/><rect x="710" y="96" width="36" height="4"/>
+    <rect x="710" y="104" width="30" height="4"/>
+  </g>
+  <!-- back: open -->
+  <rect x="782" y="90" width="84" height="16" fill="#171a22"/>
+  <rect x="782" y="116" width="60" height="5" fill="#8b9199"/>
+  <rect x="782" y="126" width="44" height="5" fill="#8b9199"/>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#8b9199" text-anchor="middle">
+    <text x="104" y="166">cover</text><text x="224" y="166">dense</text><text x="344" y="166">open</text>
+    <text x="464" y="166">dense</text><text x="584" y="166">open</text><text x="704" y="166">dense</text><text x="824" y="166">back</text>
+  </g>
+
+  <line x1="52" y1="196" x2="876" y2="196" stroke="#e3e6e0" stroke-width="1"/>
+
+  <g font-family="system-ui, sans-serif" font-size="13" fill="#565c66">
+    <text x="70" y="226"><tspan font-weight="600" fill="#171a22">Every spread the same</tspan> → no sequence. A stack of pages.</text>
+    <text x="70" y="250"><tspan font-weight="600" fill="#171a22">Every spread different</tspan> → no system. Seven publications.</text>
+    <text x="70" y="274"><tspan font-weight="600" fill="#2f6b4f">Dense, open, dense, open</tspan> → a rhythm. Usually what you want.</text>
+    <text x="70" y="298"><tspan font-weight="600" fill="#c8442a">Two heavy spreads adjacent</tspan> → the reader stalls there.</text>
+  </g>
+  <text x="450" y="328" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="17" fill="#171a22">You cannot see any of this at full size.</text>
+</svg>

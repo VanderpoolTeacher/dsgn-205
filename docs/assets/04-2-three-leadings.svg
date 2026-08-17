@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="One paragraph shown three times at tight, default and open line spacing, with nothing else changing">
+  <title>One paragraph, three leadings</title>
+  <rect width="900" height="400" fill="#ffffff"/>
+  <text x="450" y="36" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#565c66">SAME FACE · SAME SIZE · SAME MEASURE</text>
+
+  <!-- TIGHT -->
+  <text x="150" y="70" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#9e2b2b">TIGHT — 9/9</text>
+  <g font-family="Georgia, serif" font-size="12" fill="#171a22">
+    <text x="55" y="100">The pantry is open on Tuesday,</text>
+    <text x="55" y="112">Thursday and Saturday from nine</text>
+    <text x="55" y="124">until one. You do not need a referral</text>
+    <text x="55" y="136">and there is no form to fill in. Bring</text>
+    <text x="55" y="148">a bag if you have one, and if you</text>
+    <text x="55" y="160">cannot carry it home, say so.</text>
+  </g>
+  <text x="150" y="196" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#9e2b2b">Lines fuse. The eye</text>
+  <text x="150" y="214" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#9e2b2b">re-reads the same one.</text>
+
+  <!-- DEFAULT -->
+  <text x="450" y="70" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#8b9199">DEFAULT — 9/10.8</text>
+  <g font-family="Georgia, serif" font-size="12" fill="#171a22">
+    <text x="355" y="100">The pantry is open on Tuesday,</text>
+    <text x="355" y="115">Thursday and Saturday from nine</text>
+    <text x="355" y="130">until one. You do not need a referral</text>
+    <text x="355" y="145">and there is no form to fill in. Bring</text>
+    <text x="355" y="160">a bag if you have one, and if you</text>
+    <text x="355" y="175">cannot carry it home, say so.</text>
+  </g>
+  <text x="450" y="211" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#8b9199">Whatever the application</text>
+  <text x="450" y="229" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#8b9199">chose. Nobody decided it.</text>
+
+  <!-- OPEN -->
+  <text x="750" y="70" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#2f6b4f">OPEN — 9/13</text>
+  <g font-family="Georgia, serif" font-size="12" fill="#171a22">
+    <text x="655" y="100">The pantry is open on Tuesday,</text>
+    <text x="655" y="118">Thursday and Saturday from nine</text>
+    <text x="655" y="136">until one. You do not need a referral</text>
+    <text x="655" y="154">and there is no form to fill in. Bring</text>
+    <text x="655" y="172">a bag if you have one, and if you</text>
+    <text x="655" y="190">cannot carry it home, say so.</text>
+  </g>
+  <text x="750" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#2f6b4f">Comfortable at this</text>
+  <text x="750" y="244" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#2f6b4f">measure. Costs space.</text>
+
+  <line x1="55" y1="290" x2="845" y2="290" stroke="#e3e6e0" stroke-width="1"/>
+  <text x="450" y="324" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="19" fill="#171a22">Nothing changed except the space between the lines.</text>
+  <text x="450" y="352" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" fill="#565c66">Your reader will never say the leading was wrong. They will say it was hard to read — or they will stop.</text>
+  <text x="450" y="378" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">There is no correct value. A long line needs more leading than a short one.</text>
+</svg>

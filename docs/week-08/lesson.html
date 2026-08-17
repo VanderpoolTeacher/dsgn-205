@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 08 · Consistency — Lesson &middot; DSGN 205</title>
+<link rel="stylesheet" href="../style.css?v=518163b1">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="../index.html"><b>DSGN 205</b> <span>Page Layout</span></a>
+</header>
+<main>
+<nav class="crumb"><a href="../index.html">All weeks</a><span>/</span><a href="index.html">Week 8</a><span>/</span><em>Lesson</em></nav>
+<article class="doc"><h1 id="week-08--consistency--lesson">Week 08 · Consistency —
+Lesson</h1>
+<p><strong>DSGN 205 · Page Layout</strong></p>
+<p><strong>Read this before the session.</strong> About 10 minutes.</p>
+<p><strong>Two sessions this week — Fall Break closes the
+Friday.</strong> This lesson is shorter than usual on purpose; the
+session time is short and the work is hands-on.</p>
+<hr />
+<h2 id="by-the-end-of-this-week-you-can">By the end of this week you
+can</h2>
+<ol type="1">
+<li><strong>8.1</strong> Use master pages so repeating elements are
+defined once.</li>
+<li><strong>8.2</strong> Use paragraph and character styles so one
+change propagates.</li>
+<li><strong>8.3</strong> Tell a styled document from a hand-formatted
+one.</li>
+</ol>
+<hr />
+<h2 id="1--the-problem-this-week-solves">1 · The problem this week
+solves</h2>
+<p><strong>You have twelve pages and about eleven headings of the same
+kind.</strong></p>
+<p>Right now each of those headings is formatted by hand — you selected
+it, chose a size, made it bold, added space above. <strong>Every one of
+them is correct.</strong></p>
+<p><strong>Then somebody says the headings are too big.</strong></p>
+<p><strong>Hand-formatted: eleven changes.</strong> And if you miss one,
+nobody notices until it is printed. <strong>Styled: one
+change.</strong></p>
+<p><strong>That is the entire argument</strong>, and it is why this week
+exists where it does. <strong>Week 11 is when somebody says the headings
+are too big</strong> — that somebody is a critique group, and you will
+have three days.</p>
+<hr />
+<h2 id="2--what-a-style-actually-is">2 · What a style actually is</h2>
+<p><strong>A style is a set of formatting stored under a
+name.</strong></p>
+<p>You define <code>body</code> once — the face, the size, the leading,
+the space after — and then apply <code>body</code> to every paragraph of
+body text. <strong>The paragraph does not carry the formatting. It
+carries a reference to the definition.</strong></p>
+<p><strong>Change the definition and every paragraph that references it
+changes.</strong></p>
+<p><strong>Name them as you would in a real file.</strong>
+<code>heading-1</code>, <code>body</code>, <code>caption</code> — not
+<code>Style 1</code>. You will have eight or nine by the end and you
+need to know which is which.</p>
+<hr />
+<h2
+id="3--applying-a-style-changes-nothing-and-that-is-the-difficulty">3 ·
+Applying a style changes nothing, and that is the difficulty</h2>
+<p><strong>Here is why this is hard to teach and easy to
+skip.</strong></p>
+<p>You format a heading by hand. You define a style from it. You apply
+the style. <strong>Nothing happens. The page is identical.</strong></p>
+<p>It stays identical through the whole build. <strong>The two documents
+diverge only at the moment something has to change</strong> — and by
+then you have made the choice.</p>
+<p><strong>A hand-formatted publication and a styled one look the same
+right up until they do not.</strong></p>
+<hr />
+<h2 id="4--the-override-and-why-it-is-the-thing-to-watch-for">4 · The
+override, and why it is the thing to watch for</h2>
+<p><strong>You apply <code>heading-2</code> to eleven headings. Then you
+decide one of them should be a bit bigger, and you nudge it by
+hand.</strong></p>
+<p><strong>That heading is now overridden.</strong> It reports as
+styled. It looks styled. <strong>And it will not follow the definition
+any more.</strong></p>
+<p>Change <code>heading-2</code> later and ten headings move.
+<strong>One does not</strong>, and you will not notice until somebody
+reads the printed copy.</p>
+<p><strong>This is invisible.</strong> There is no way to see an
+override by looking at the page — which is why there is a check.</p>
+<hr />
+<h2 id="5--the-propagation-check">5 · The propagation check</h2>
+<blockquote>
+<p><strong>Change one style definition and count what
+moves.</strong></p>
+</blockquote>
+<p><strong>Take your body style. Change the leading by 2 pt. Look at the
+whole document.</strong></p>
+<div class="tbl"><table>
+<tbody>
+<tr>
+<td><strong>Everything moved</strong></td>
+<td>Your styles are load-bearing</td>
+</tr>
+<tr>
+<td><strong>Two paragraphs did not</strong></td>
+<td><strong>You have found two overrides.</strong> Fix them and run it
+again</td>
+</tr>
+<tr>
+<td><strong>Nothing moved</strong></td>
+<td>Nothing is actually applied. You have styles defined and not
+used</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Then put the leading back.</strong></p>
+<p><strong>This is the only way to tell the two states apart</strong>,
+and it takes about fifteen seconds. <strong>You will be asked to run it
+in the lab and again in week 11.</strong></p>
+<hr />
+<h2 id="6--master-pages">6 · Master pages</h2>
+<p><strong>A master page holds what repeats on every page</strong> — the
+margins, the running head, the folio, anything that appears in the same
+place throughout.</p>
+<p><strong>Define it once. Every page built from it inherits
+it.</strong></p>
+<p><strong>The same argument as styles</strong>, applied to position
+rather than formatting: change the running head on the master and it
+changes on all twelve pages.</p>
+<p><strong>What goes on a master:</strong> margins and columns, running
+heads, page numbers, anything appearing in a fixed position on most
+pages.</p>
+<p><strong>What does not:</strong> content. <strong>If it is different
+on each page, it is not a master page element.</strong></p>
+<hr />
+<h2 id="7--character-and-object-styles-briefly">7 · Character and object
+styles, briefly</h2>
+<p><strong>Paragraph styles apply to a whole paragraph.</strong></p>
+<p><strong>Character styles</strong> apply to a run of text inside one —
+a bold lead-in, a date inside a sentence, a phone number.</p>
+<p><strong>Object styles</strong> apply to frames — an image frame with
+a consistent inset, a coloured box.</p>
+<p><strong>Both matter less than paragraph styles for your
+publication</strong> and both work the same way. <strong>Get the
+paragraph styles right first.</strong></p>
+<hr />
+<h2 id="self-check">Self-check</h2>
+<p>Answer these before the session. If you cannot, re-read the section
+named.</p>
+<ol type="1">
+<li>Your partner asks for all headings two points smaller. What does
+that cost hand-formatted, and styled? <em>(§1)</em></li>
+<li>What does a paragraph carry, if not its formatting?
+<em>(§2)</em></li>
+<li>Why is this week hard to teach? <em>(§3)</em></li>
+<li>What is an override, and why can you not see one? <em>(§4)</em></li>
+<li>You change a style definition and nothing moves at all. What has
+happened? <em>(§5)</em></li>
+<li>Name two things that belong on a master page and one that does not.
+<em>(§6)</em></li>
+</ol>
+<hr />
+<h2 id="before-the-session">Before the session</h2>
+<p><strong>Required — 1 hour.</strong></p>
+<ul>
+<li><strong>Bring the two spreads from week 7</strong>, working, in one
+file, guides on.</li>
+<li><strong>Nothing to read beyond this.</strong> The week is entirely
+hands-on and there are only two sessions.</li>
+</ul>
+<p><strong>If your spreads are not built, build them before
+Monday.</strong> There is no time in two sessions to start from nothing,
+and week 9 drafts the whole publication.</p>
+</article>
+</main>
+<footer>
+  <p>DSGN 205 &middot; Page Layout</p>
+  <p class="fine">Student materials, generated from course source.</p>
+</footer>
+</body>
+</html>

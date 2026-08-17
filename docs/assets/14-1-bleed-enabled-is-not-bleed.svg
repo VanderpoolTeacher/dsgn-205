@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="Two page setups both with bleed enabled, one with artwork reaching the bleed line and one stopping at the trim, both shown after an imprecise cut">
+  <title>Bleed enabled is not bleed created</title>
+  <rect width="900" height="420" fill="#ffffff"/>
+  <text x="450" y="36" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#565c66">BOTH DOCUMENTS HAVE BLEED ENABLED IN SETUP</text>
+
+  <!-- LEFT -->
+  <text x="220" y="72" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#9e2b2b">ARTWORK STOPS AT TRIM</text>
+  <rect x="130" y="88" width="180" height="150" fill="none" stroke="#c8442a" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="145" y="103" width="150" height="120" fill="#2f4f6b"/>
+  <rect x="145" y="103" width="150" height="120" fill="none" stroke="#171a22" stroke-width="1"/>
+  <text x="322" y="94" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#c8442a">bleed line</text>
+  <text x="220" y="256" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">Exports without a single error.</text>
+
+  <!-- RIGHT -->
+  <text x="680" y="72" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#2f6b4f">ARTWORK REACHES THE LINE</text>
+  <rect x="590" y="88" width="180" height="150" fill="#2f4f6b"/>
+  <rect x="590" y="88" width="180" height="150" fill="none" stroke="#2f6b4f" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="605" y="103" width="150" height="120" fill="none" stroke="#ffffff" stroke-width="1"/>
+  <text x="782" y="94" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#2f6b4f">bleed line</text>
+  <text x="680" y="256" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">Exports without a single error.</text>
+
+  <line x1="130" y1="278" x2="770" y2="278" stroke="#e3e6e0" stroke-width="1"/>
+  <text x="450" y="304" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1.2" fill="#565c66">AFTER A CUT THAT DRIFTS 1 mm</text>
+
+  <rect x="152" y="318" width="150" height="48" fill="#2f4f6b"/>
+  <rect x="145" y="318" width="7" height="48" fill="#ffffff" stroke="#c8442a" stroke-width="1"/>
+  <text x="220" y="386" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#9e2b2b">A white sliver. Fails at the press.</text>
+
+  <rect x="612" y="318" width="150" height="48" fill="#2f4f6b"/>
+  <text x="680" y="386" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#2f6b4f">Clean. The cut went through artwork.</text>
+
+  <text x="450" y="412" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="17" fill="#171a22">Check it in the working file, not in the export dialog.</text>
+</svg>

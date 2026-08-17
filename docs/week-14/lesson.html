@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 14 · Output requirements — Lesson &middot; DSGN 205</title>
+<link rel="stylesheet" href="../style.css?v=518163b1">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="../index.html"><b>DSGN 205</b> <span>Page Layout</span></a>
+</header>
+<main>
+<nav class="crumb"><a href="../index.html">All weeks</a><span>/</span><a href="index.html">Week 14</a><span>/</span><em>Lesson</em></nav>
+<article class="doc"><h1 id="week-14--output-requirements--lesson">Week 14 · Output
+requirements — Lesson</h1>
+<p><strong>DSGN 205 · Page Layout</strong></p>
+<p><strong>Read this before the session.</strong> About 12 minutes.</p>
+<p><strong>This week has one session.</strong> Thanksgiving closes the
+other two, and <strong>both editions are finished across the
+break.</strong> Read this properly — it is doing more work than
+usual.</p>
+<hr />
+<h2 id="by-the-end-of-this-week-you-can">By the end of this week you
+can</h2>
+<ol type="1">
+<li><strong>14.1</strong> State a destination's real requirements.</li>
+<li><strong>14.2</strong> Match each export setting to the requirement
+it satisfies.</li>
+</ol>
+<hr />
+<h2 id="1--an-export-is-an-answer-to-a-question">1 · An export is an
+answer to a question</h2>
+<p><strong>The question is the destination's.</strong></p>
+<blockquote>
+<p><em>"Exported as PDF/X-1a"</em> — <strong>following an
+instruction.</strong></p>
+<p><em>"3 mm bleed, because the trim drifts and artwork stopping at the
+edge leaves a white sliver"</em> — <strong>preparing a
+file.</strong></p>
+</blockquote>
+<p><strong>The correspondence between setting and requirement is the
+whole outcome.</strong> Not the file. Not the preset. <strong>The
+reason.</strong></p>
+<hr />
+<h2 id="2--what-a-print-destination-actually-requires">2 · What a print
+destination actually requires</h2>
+<p><strong>These are real requirements, not teaching
+approximations.</strong></p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Typical</th>
+<th>Why the destination needs it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Format</strong></td>
+<td><strong>PDF/X-1a</strong></td>
+<td>A locked-down PDF — fonts embedded, no live transparency. What a
+press RIP expects</td>
+</tr>
+<tr>
+<td><strong>Colour</strong></td>
+<td><strong>CMYK</strong></td>
+<td>The press has four inks. An RGB file gets converted by somebody who
+is not you, at a moment you cannot see</td>
+</tr>
+<tr>
+<td><strong>Resolution</strong></td>
+<td><strong>300 ppi at final size</strong></td>
+<td>Below ~250 the halftone screen shows. <strong>At final size is the
+load-bearing half</strong> — a 300 ppi image scaled up 200% is a 150 ppi
+image</td>
+</tr>
+<tr>
+<td><strong>Bleed</strong></td>
+<td><strong>3 mm</strong> every edge</td>
+<td>The guillotine is not perfect. Artwork stopping at the trim leaves a
+white sliver when the cut drifts</td>
+</tr>
+<tr>
+<td><strong>Marks</strong></td>
+<td><strong>Crop marks on</strong>, offset beyond the bleed</td>
+<td>They tell the cutter where the trim actually is</td>
+</tr>
+<tr>
+<td><strong>Fonts</strong></td>
+<td><strong>Embedded</strong></td>
+<td>A font the shop does not own gets substituted silently</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-one-that-catches-everybody-nine-weeks-later">The one that
+catches everybody, nine weeks later</h3>
+<blockquote>
+<p><strong>Setting bleed in the export dialog does not create
+bleed.</strong></p>
+</blockquote>
+<p><strong>You were told this in week 5.</strong> It comes back now
+because it is the most common way a competent student loses marks on
+component E.</p>
+<p><strong>Switching bleed on gives you a red line 3 mm outside the
+page. Artwork still has to extend to it.</strong> A document with bleed
+enabled and artwork stopping at the trim <strong>exports without a
+single error and fails at the press.</strong></p>
+<p><strong>Check it in the working file, not in the export.</strong></p>
+<hr />
+<h2 id="3--what-a-screen-destination-requires">3 · What a screen
+destination requires</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Typical</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dimensions</strong></td>
+<td><strong>The platform's pixel count</strong></td>
+<td>Larger gets downsampled by their compressor; smaller gets upscaled
+and softens</td>
+</tr>
+<tr>
+<td><strong>Format</strong></td>
+<td><strong>PNG</strong> for flat colour and type ·
+<strong>JPEG</strong> for photographs</td>
+<td>PNG keeps letterform edges crisp. JPEG is smaller for continuous
+tone and worse for type</td>
+</tr>
+<tr>
+<td><strong>Colour</strong></td>
+<td><strong>RGB</strong>, sRGB profile</td>
+<td>Screens are RGB. A CMYK export posts as a dull, shifted version</td>
+</tr>
+<tr>
+<td><strong>Compression</strong></td>
+<td><strong>JPEG quality 80+</strong></td>
+<td>Below that, ringing appears around type first</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-one-that-catches-everybody-here">The one that catches
+everybody here</h3>
+<blockquote>
+<p><strong><code>72 ppi</code> is not a screen requirement.</strong></p>
+</blockquote>
+<p><strong>A screen destination is specified in pixels</strong>, and the
+ppi field is a leftover from print. <strong>A 1080 × 1080 image is the
+same image at 72 ppi and at 300 ppi.</strong></p>
+<hr />
+<h2 id="4--two-destinations-materially-different">4 · Two destinations,
+materially different</h2>
+<p><strong>Your output package needs two, and they must differ in more
+than format.</strong></p>
+<p><strong>Two print jobs is one destination twice.</strong> So is a
+square social post and a story post.</p>
+<p><strong>The pair is what makes the outcome checkable</strong> — where
+the settings differ, you have to say why. <strong>A single export cannot
+distinguish a student who understands output from one who used a
+preset.</strong></p>
+<hr />
+<h2 id="5--what-the-session-is-and-is-not">5 · What the session is, and
+is not</h2>
+<p><strong>One session. It is a check.</strong></p>
+<p><strong>You will not be working in it.</strong> You will be stating —
+out loud and in writing — two destinations, what each requires, and what
+still has to change in both editions.</p>
+<p><strong>Nobody leaves without those.</strong></p>
+<p><strong>Why:</strong> after this session there is a holiday, and then
+everything is due. <strong>A student who leaves vague finishes the
+project across a break with nobody to ask</strong>, and produces two
+exports from presets.</p>
+<hr />
+<h2 id="6--what-you-do-across-the-break">6 · What you do across the
+break</h2>
+<p><strong>Both editions finished.</strong> The revision list from week
+13's divergences, plus anything from critique you have not answered.</p>
+<p><strong>The output package</strong> — two exports, two sets of
+requirements, and which setting satisfies which.</p>
+<p><strong>Your generation record closed</strong>, and <strong>read end
+to end before week 15.</strong></p>
+<p><strong>This is the heaviest week of the term</strong> — about 7.5
+hours — and it is spread across a holiday. <strong>Plan it now, not on
+the Sunday.</strong></p>
+<hr />
+<h2 id="self-check">Self-check</h2>
+<p>Answer these before the session. If you cannot, re-read the section
+named.</p>
+<ol type="1">
+<li>What is the difference between following an instruction and
+preparing a file? <em>(§1)</em></li>
+<li>You enabled bleed in the export dialog. Is your file ready?
+<em>(§2)</em></li>
+<li>Why does <em>at final size</em> matter in the resolution
+requirement? <em>(§2)</em></li>
+<li>A student sets their social post to 72 ppi. What have they
+misunderstood? <em>(§3)</em></li>
+<li>Why will two print jobs not satisfy the output package?
+<em>(§4)</em></li>
+<li>What must you have written down before you leave the session?
+<em>(§5)</em></li>
+</ol>
+<hr />
+<h2 id="before-the-session">Before the session</h2>
+<p><strong>Required — 1 hour.</strong></p>
+<ul>
+<li><strong>Bring both editions</strong>, in whatever state they are
+in.</li>
+<li><strong>Bring your week 13 divergences</strong>, written as a list
+of what still has to change.</li>
+<li><strong>Come with two candidate destinations</strong> and whatever
+you have found out about their requirements.</li>
+</ul>
+<p><strong>Do not arrive having finished nothing because you wanted to
+arrive with something good.</strong> The session works on whatever state
+you are in.</p>
+</article>
+</main>
+<footer>
+  <p>DSGN 205 &middot; Page Layout</p>
+  <p class="fine">Student materials, generated from course source.</p>
+</footer>
+</body>
+</html>

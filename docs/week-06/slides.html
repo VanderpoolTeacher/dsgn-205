@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 6 slides &middot; DSGN 205</title>
+<link rel="stylesheet" href="../style.css?v=518163b1">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="../index.html"><b>DSGN 205</b> <span>Page Layout</span></a>
+</header>
+<main>
+<nav class="crumb"><a href="../index.html">All weeks</a><span>/</span><a href="index.html">Week 6</a><span>/</span><em>Slides</em></nav>
+<h1>Week 6 slides<span class="sub">Generating and judging options</span></h1><p class="rvnote">What was on screen in class. Arrow keys or click to move.</p><div class="deckwrap" id="deckwrap"><div class="deck" id="deck" tabindex="0"><section class="slide"><div class="stext"><p class="sn">1 / 10</p><h2>Title</h2><div class="sbody"><p>DSGN 205 · Page Layout<br />
+<strong>Week 6 — Generating and judging options</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">2 / 10</p><h2>Lesson outcomes</h2><div class="sbody">
+
+<p><strong>6.1</strong> Fix a grid and say why this one for this
+content.<br />
+<strong>6.2</strong> Generate layout options with an AI-assisted
+tool.<br />
+<strong>6.3</strong> Reject an option on stated grounds — creative and
+ethical, distinguishably.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">3 / 10</p><h2>Fix your grid</h2><div class="sbody">
+
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">4 / 10</p><h2>Read the second half of the outcome</h2><div class="sbody">
+
+<p>Use AI-assisted tools for layout generation or content
+styling —</p>
+<p><strong>— while applying ethical and creative oversight.</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">5 / 10</p><h2>What these tools are good for</h2><div class="sbody">
+
+<p>Producing arrangements <strong>faster than you can</strong>, of
+things <strong>you have already decided.</strong></p>
+<p>It does not know your reader is standing in a lobby.<br />
+It does not know the opening hours matter more than the mission
+statement.<br />
+It does not know your partner's longest paragraph cannot be cut.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">6 / 10</p><h2>The retention rule</h2><div class="sbody">
+
+<p><strong>Everything is kept. Every prompt, every output, used or
+not.</strong></p>
+<p>Six minimum this week. Everything after.</p>
+</div></div></section>
+<section class="slide split"><div class="stext"><p class="sn">7 / 10</p><h2>The rejections are the evidence</h2><div class="sbody">
+
+<p>What you <strong>kept</strong> shows you can operate a tool.</p>
+<p>What you <strong>rejected — and why</strong> — shows judgement.</p>
+</div></div><div class="sfig"><img src="../assets/06-1-two-records.svg" alt="Two generation records compared, one with everything kept and one with reasoned rejections" loading="lazy"></div></section>
+<section class="slide"><div class="stext"><p class="sn">8 / 10</p><h2>Two kinds, and they are different</h2><div class="sbody">
+
+<p><strong>Creative</strong> — "the column structure fights the
+article lengths I actually have."</p>
+<p><strong>Ethical</strong> — "I cannot say where this imagery came
+from or whether anyone consented to it."</p>
+<p><strong>Both required. A record with only one kind is half a
+record.</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">9 / 10</p><h2>[Demo] Generate live, reject out loud</h2><div class="sbody">
+
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">10 / 10</p><h2>Where the boundary is</h2><div class="sbody">
+
+<p><strong>Generated material may appear in your work — provided you can
+account for it.</strong></p>
+<p>What you may not submit is anything you cannot explain.</p>
+<p><strong>In week 15 you account for a rejection you did not
+choose.</strong></p>
+</div></div></section></div><div class="dhud"><button type="button" id="prev">&larr; Back</button><span id="dcount"></span><span class="dright"><button type="button" id="fs">Full screen</button><button type="button" id="next">Next &rarr;</button></span></div></div>
+<script>
+(function(){
+  var d=document.getElementById('deck');
+  if(!d) return;
+  var s=[].slice.call(d.querySelectorAll('.slide')), i=0,
+      c=document.getElementById('dcount');
+  var pv=document.getElementById('prev'), nx=document.getElementById('next');
+  function show(n){ i=Math.max(0,Math.min(s.length-1,n));
+    s.forEach(function(el,k){el.classList.toggle('on',k===i);});
+    c.textContent=(i+1)+' / '+s.length;
+    pv.disabled=(i===0); nx.disabled=(i===s.length-1); }
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key===' '){show(i+1);e.preventDefault();}
+    else if(e.key==='ArrowLeft'){show(i-1);e.preventDefault();}
+    else if(e.key==='Home'){show(0);e.preventDefault();}
+    else if(e.key==='End'){show(s.length-1);e.preventDefault();}});
+  d.addEventListener('click',function(){ if(i<s.length-1) show(i+1); });
+  document.getElementById('next').addEventListener('click',function(e){e.stopPropagation();show(i+1);});
+  document.getElementById('prev').addEventListener('click',function(e){e.stopPropagation();show(i-1);});
+  var wrap=document.getElementById('deckwrap'), fsb=document.getElementById('fs');
+  function inFS(){return document.fullscreenElement||document.webkitFullscreenElement;}
+  function paint(on){ wrap.classList.toggle('presenting',on);
+    document.body.classList.toggle('presenting',on);
+    fsb.textContent=on?'Exit full screen':'Full screen';
+    if(on) d.focus(); }
+  fsb.addEventListener('click',function(e){ e.stopPropagation();
+    var on=!wrap.classList.contains('presenting');
+    paint(on);
+    try{ if(on){ (wrap.requestFullscreen||wrap.webkitRequestFullscreen||function(){}).call(wrap); }
+         else if(inFS()){ (document.exitFullscreen||document.webkitExitFullscreen).call(document); } }
+    catch(err){}
+  });
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){
+    document.addEventListener(ev,function(){ if(!inFS()) paint(false); });});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&wrap.classList.contains('presenting')) paint(false);});
+  d.addEventListener('click',function(e){
+    var b=e.target.closest('.opt'); if(!b) return;
+    e.stopPropagation();
+    var box=b.closest('.check'), fb=box.querySelector('.qfb'),
+        ok=b.dataset.k===box.dataset.answer;
+    box.querySelectorAll('.opt').forEach(function(o){o.classList.remove('picked');});
+    b.classList.add('picked');
+    box.classList.toggle('right',ok); box.classList.toggle('wrong',!ok);
+    var t=b.dataset.fb.replace(/^(Right|Yes|Correct)[.,]?\s*/i,'');
+    fb.innerHTML='<b>'+(ok?'Yes.':'Not this one.')+'</b> '+t;
+  },true);
+  var x=null;
+  d.addEventListener('touchstart',function(e){x=e.changedTouches[0].clientX;},{passive:true});
+  d.addEventListener('touchend',function(e){ if(x===null)return;
+    var dx=e.changedTouches[0].clientX-x; if(Math.abs(dx)>45) show(dx<0?i+1:i-1); x=null;},{passive:true});
+  show(0);
+})();
+</script>
+
+</main>
+<footer>
+  <p>DSGN 205 &middot; Page Layout</p>
+  <p class="fine">Student materials, generated from course source.</p>
+</footer>
+</body>
+</html>

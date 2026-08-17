@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-label="Two generation records compared — one with six entries all marked kept, one with two taken and four rejected with written reasons">
+  <title>Two generation records</title>
+  <rect width="900" height="440" fill="#ffffff"/>
+
+  <text x="220" y="40" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#565c66">EVIDENCES USE</text>
+  <text x="680" y="40" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.2" fill="#2f6b4f">EVIDENCES OVERSIGHT</text>
+
+  <!-- LEFT -->
+  <rect x="70" y="58" width="300" height="290" fill="#fbfbfa" stroke="#ced3ca" stroke-width="1"/>
+  <g font-family="system-ui, sans-serif" font-size="12.5">
+    <text x="88" y="86" fill="#171a22">1 · three-column</text><text x="330" y="86" text-anchor="end" fill="#8b9199">kept</text>
+    <text x="88" y="130" fill="#171a22">2 · two-column</text><text x="330" y="130" text-anchor="end" fill="#8b9199">kept</text>
+    <text x="88" y="174" fill="#171a22">3 · image-led</text><text x="330" y="174" text-anchor="end" fill="#8b9199">kept</text>
+    <text x="88" y="218" fill="#171a22">4 · four-column</text><text x="330" y="218" text-anchor="end" fill="#8b9199">kept</text>
+    <text x="88" y="262" fill="#171a22">5 · full-bleed</text><text x="330" y="262" text-anchor="end" fill="#8b9199">kept</text>
+    <text x="88" y="306" fill="#171a22">6 · stacked</text><text x="330" y="306" text-anchor="end" fill="#8b9199">kept</text>
+  </g>
+  <text x="220" y="378" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" fill="#565c66">Six generations. Six decisions</text>
+  <text x="220" y="396" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" fill="#565c66">that all went the same way.</text>
+
+  <line x1="450" y1="58" x2="450" y2="360" stroke="#e3e6e0" stroke-width="1"/>
+
+  <!-- RIGHT -->
+  <rect x="530" y="58" width="300" height="290" fill="#fbfbfa" stroke="#2f6b4f" stroke-width="1"/>
+  <g font-family="system-ui, sans-serif" font-size="12.5">
+    <text x="548" y="82" fill="#171a22">1 · three-column</text><text x="790" y="82" text-anchor="end" fill="#2f6b4f">taken — spacing</text>
+    <text x="548" y="122" fill="#171a22">2 · four-column</text><text x="790" y="122" text-anchor="end" fill="#c8442a">rejected</text>
+    <text x="548" y="139" font-size="11" fill="#8b9199">assumes four short pieces; I have one long</text>
+    <text x="548" y="179" fill="#171a22">3 · image-led</text><text x="790" y="179" text-anchor="end" fill="#c8442a">rejected</text>
+    <text x="548" y="196" font-size="11" fill="#8b9199">dates become third read; job says first</text>
+    <text x="548" y="236" fill="#171a22">4 · with imagery</text><text x="790" y="236" text-anchor="end" fill="#9e6812">rejected — ethical</text>
+    <text x="548" y="253" font-size="11" fill="#8b9199">cannot say where the photograph came from</text>
+    <text x="548" y="293" fill="#171a22">5 · stacked</text><text x="790" y="293" text-anchor="end" fill="#2f6b4f">taken — order</text>
+    <text x="548" y="325" fill="#171a22">6 · full-bleed</text><text x="790" y="325" text-anchor="end" fill="#c8442a">rejected — no bleed on office printer</text>
+  </g>
+  <text x="680" y="378" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" fill="#2f6b4f">Same six generations.</text>
+  <text x="680" y="396" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" fill="#2f6b4f"><tspan font-weight="600">Four rejections with reasons.</tspan></text>
+
+  <text x="450" y="428" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="19" fill="#171a22">What you kept shows you can operate a tool. What you rejected shows judgement.</text>
+</svg>
